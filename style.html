@@ -1,0 +1,31 @@
+<style>
+header[data-testid="stHeader"]{display:none}
+.stMainBlockContainer{padding-top:3.2rem;max-width:840px}
+.brand{font:bold 24px Georgia;letter-spacing:-1px;white-space:nowrap}
+.brand span{display:inline-block;background:#056750;color:white;padding:2px 8px 5px;border-radius:12px}
+.brand small,.welcome b{font:700 11px sans-serif;letter-spacing:2px}
+.brand small{color:#657b72;margin-left:6px}
+.welcome{text-align:center;padding:3vh 0 2vh;animation:arrive .38s ease-out}
+.welcome b{color:#a34c1c}
+.welcome h1{font:normal clamp(34px,5vw,57px) Georgia;letter-spacing:-1.6px;padding:16px 0 8px}
+.welcome p{color:#587069}
+.st-key-suggestions button{background:white;min-height:86px;text-align:left;justify-content:flex-start;padding:16px;border-radius:18px;border-color:#dbe4dc;transition:transform .2s,background .2s}
+.st-key-suggestions button:hover{transform:translateY(-2px);background:#edf6ed}
+.st-key-suggestions button span{color:#08765a}
+[data-testid="stChatMessage"]{animation:arrive .24s ease-out;border-radius:20px;padding:16px}
+[data-testid="stText"]{font:inherit;line-height:1.6}
+@keyframes arrive{from{opacity:0;transform:translateY(6px)}}
+@media(max-width:640px){.welcome{padding:10px 0}.stMainBlockContainer{padding-top:3.6rem}.st-key-suggestions button{min-height:52px;padding:8px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:640px){
+.st-key-topbar [data-testid="stHorizontalBlock"]{flex-wrap:nowrap;gap:6px}
+.st-key-topbar [data-testid="stColumn"]{min-width:0!important;flex:1!important}
+.brand small{display:none}.brand{font-size:18px}
+.st-key-topbar button{padding:4px!important}
+.welcome h1{padding:4px 0}.welcome p{margin:0}
+.st-key-suggestions button p{white-space:normal!important}
+}
+</style>
+
+
+
